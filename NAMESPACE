@@ -2,6 +2,7 @@
 
 export(as_rut)
 export(rut10_rutnum)
+export(rut_is_valid)
 export(rut_rut10)
 export(rutnum_dv)
 export(rutnum_rut)
